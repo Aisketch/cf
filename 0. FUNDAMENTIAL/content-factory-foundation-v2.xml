@@ -1,0 +1,1250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content_factory_foundation_v2>
+  
+  <!-- ============================================ -->
+  <!-- МЕТА-ІНФОРМАЦІЯ -->
+  <!-- ============================================ -->
+  <metadata>
+    <version>2.0</version>
+    <last_updated>2025-11-15</last_updated>
+    <status>Фундаментальна база після аналізу відповідей</status>
+    <principle>MECE (Mutually Exclusive, Collectively Exhaustive)</principle>
+    <approach>Evergreen структура для масштабованого контент-заводу</approach>
+  </metadata>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 1: БІЗНЕС-КОНТЕКСТ (BUSINESS CONTEXT) -->
+  <!-- ============================================ -->
+  <business_context>
+    
+    <company_profile>
+      <name>Agency420</name>
+      <vertical>Cannabis Marketing Agency</vertical>
+      <focus>B2B маркетингові послуги виключно для канабіс-індустрії</focus>
+      <stage>Early Growth (недавно запущена)</stage>
+      <strategic_positioning>Стати агенцією №1 в cannabis marketing до mainstream adoption</strategic_positioning>
+      <founder>
+        <name>Арсеній</name>
+        <role>CEO & Chief Marketer</role>
+        <personal_brand_goal>Маркетолог №1 в канабіс-індустрії</personal_brand_goal>
+        <time_commitment>До 15 годин/тиждень на контент</time_commitment>
+      </founder>
+    </company_profile>
+
+    <market_analysis>
+      <niche_status>Слабо зайнята інформаційна ніша</niche_status>
+      <competition_level>Низька (декілька інфлюенсерів та агенцій)</competition_level>
+      <opportunity_window>Велика - можливість стати thought leader до масового входження конкурентів</opportunity_window>
+      <market_gaps>
+        <gap>Недостатньо якісного контенту про маркетинг для cannabis</gap>
+        <gap>Відсутність системних експертів</gap>
+        <gap>Мало практичних кейсів та рішень</gap>
+      </market_gaps>
+    </market_analysis>
+
+    <strategic_pillars>
+      <pillar id="1">
+        <name>Особистий бренд Арсенія</name>
+        <goal>Стати найвпізнаванішим експертом</goal>
+        <approach>Thought leadership через контент</approach>
+      </pillar>
+      <pillar id="2">
+        <name>Агресивний контент-маркетинг</name>
+        <investment>Максимум часу та ресурсів</investment>
+        <volume>Високий об'єм якісного контенту</volume>
+      </pillar>
+      <pillar id="3">
+        <name>Мультиканальна дистрибуція</name>
+        <goal>Максимальне охоплення ЦА</goal>
+        <approach>Адаптація контенту під різні платформи</approach>
+      </pillar>
+    </strategic_pillars>
+
+  </business_context>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 2: ЦІЛІ ТА МЕТРИКИ (GOALS & METRICS) -->
+  <!-- ============================================ -->
+  <goals_and_metrics>
+    
+    <primary_goals timeframe="3-6 місяців">
+      
+      <goal id="1" category="Brand Awareness">
+        <name>Охоплення</name>
+        <target>1,000,000</target>
+        <unit>impression/місяць</unit>
+        <measurement>По всім каналам поширення</measurement>
+        <priority>HIGH</priority>
+      </goal>
+
+      <goal id="2" category="Lead Generation">
+        <name>Qualified Leads</name>
+        <target>50</target>
+        <unit>leads/місяць</unit>
+        <quality>Qualified (ICP match)</quality>
+        <priority>CRITICAL</priority>
+        <note>Без цього всі інші цілі - просто мрії</note>
+      </goal>
+
+      <goal id="3" category="Client Acquisition">
+        <name>Нові клієнти</name>
+        <target_6months>5</target_6months>
+        <unit>клієнтів/місяць</unit>
+        <avg_deal_size>$2,000</avg_deal_size>
+        <expected_mrr>$10,000</expected_mrr>
+        <conversion_rate>18%</conversion_rate>
+        <note>Lead → Client конверсія перевірена на 10+ проектах</note>
+      </goal>
+
+      <goal id="4" category="Viral Content">
+        <name>Віральні відео</name>
+        <target>1-2</target>
+        <unit>відео/місяць</unit>
+        <topic>Маркетинг + Канабіс</topic>
+        <platforms>Instagram, TikTok, YouTube Shorts</platforms>
+      </goal>
+
+    </primary_goals>
+
+    <financial_metrics>
+      <roi>
+        <target_ltv_cac_ratio>5:1</target_ltv_cac_ratio>
+        <current_cac>TBD</current_cac>
+        <target_cac>Low (через organic контент)</target_cac>
+      </roi>
+      <revenue_from_content>
+        <target_12months>$1M ARR</target_12months>
+        <source>Контент-ліди тільки</source>
+      </revenue_from_content>
+    </financial_metrics>
+
+    <content_production_targets>
+      
+      <vertical_video>
+        <viral_entertainment>
+          <target>30-60</target>
+          <unit>відео/місяць</unit>
+          <duration>15-60 сек</duration>
+          <purpose>Віральне охоплення, фан-контент</purpose>
+        </viral_entertainment>
+        <news_format>
+          <target>30</target>
+          <unit>відео/місяць</unit>
+          <duration>15-45 сек</duration>
+          <purpose>Збір та утримання ЦА, актуальність</purpose>
+        </news_format>
+        <business_value>
+          <target>30-60</target>
+          <unit>відео/місяць</unit>
+          <duration>30-90 сек</duration>
+          <purpose>Бізнес-цінність, маркетинг інсайти</purpose>
+        </business_value>
+      </vertical_video>
+
+      <horizontal_video>
+        <longform_business>
+          <target>4</target>
+          <unit>відео/місяць</unit>
+          <duration>5-12 хвилин</duration>
+          <platform>YouTube</platform>
+          <purpose>Глибинне розкриття, експертність</purpose>
+        </longform_business>
+      </horizontal_video>
+
+      <text_content>
+        <microblogging>
+          <platforms>X (Twitter), Threads</platforms>
+          <target>60</target>
+          <unit>постів/місяць</unit>
+          <format>Короткий формат</format>
+        </microblogging>
+        <longform>
+          <platforms>Telegram, Reddit</platforms>
+          <target>30</target>
+          <unit>постів/місяць</unit>
+          <topic>Cannabis маркетинг та бізнес</topic>
+        </longform>
+      </text_content>
+
+      <weekly_formula name="10-3-1-5">
+        <vertical_videos>10/тиждень</vertical_videos>
+        <linkedin_posts>3/тиждень</linkedin_posts>
+        <youtube_videos>1/тиждень</youtube_videos>
+        <x_posts>5/тиждень</x_posts>
+        <total_units>19 одиниць контенту/тиждень</total_units>
+        <note>Якщо робити вручну - здохнеш. Потрібна автоматизація.</note>
+      </weekly_formula>
+
+    </content_production_targets>
+
+    <key_principle>
+      <philosophy>Швидкість важливіша за досконалість</philosophy>
+      <approach>Краще 50 "добрих" відео, ніж 5 "ідеальних"</approach>
+      <focus>Контент має продавати, а не просто набирати лайки</focus>
+    </key_principle>
+
+  </goals_and_metrics>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 3: ЦІЛЬОВА АУДИТОРІЯ (TARGET AUDIENCE) -->
+  <!-- ============================================ -->
+  <target_audience>
+    
+    <ideal_customer_profile name="Giorgio">
+      <named_after>Перший клієнт Yumz Lab</named_after>
+      
+      <demographics>
+        <roles>
+          <role>Founders/CEO THC брендів</role>
+          <role>CMO диспенсерів</role>
+        </roles>
+        <company_size>
+          <arr_range>$200K - $20M ARR</arr_range>
+        </company_size>
+        <age_range>27-45 років</age_range>
+        <geography>
+          <primary>США (California, Colorado, Michigan, NY, Florida)</primary>
+          <secondary>Канада</secondary>
+        </geography>
+      </demographics>
+
+      <psychographics>
+        <traits>
+          <trait>Growth-хакери, які експериментують</trait>
+          <trait>Data-driven підхід до рішень</trait>
+          <trait>Готові ризикувати (risk appetite 3/5)</trait>
+          <trait>Ненавидять теоретиків</trait>
+          <trait>Шукають конкретні рішення з цифрами</trait>
+        </traits>
+      </psychographics>
+
+      <pain_points status="TBD - потрібне глибинне дослідження">
+        <pain id="1">
+          <problem>Meta/Instagram банять рекламу</problem>
+          <frequency>100% клієнтів стикаються</frequency>
+          <severity>CRITICAL</severity>
+        </pain>
+        <pain id="2">
+          <problem>Shadowban на соціалках</problem>
+          <impact>"Спалили" основний акаунт = смерть бізнесу</impact>
+          <severity>HIGH</severity>
+        </pain>
+        <pain id="3">
+          <problem>CAC $100+ через афіліатів</problem>
+          <note>Просто грабіж</note>
+          <severity>HIGH</severity>
+        </pain>
+        <pain id="4">
+          <problem>Органічний reach менше 30%</problem>
+          <cause>Instagram душить канабіс-контент</cause>
+          <severity>MEDIUM</severity>
+        </pain>
+        <pain id="5">
+          <status>TBD - потрібне додаткове глибинне дослідження</status>
+        </pain>
+      </pain_points>
+
+      <frequent_questions status="TBD - потрібне глибинне дослідження">
+        <example_questions>
+          <question frequency="50%">А мій основний акаунт не забанять?</question>
+          <question frequency="100%">Скільки реальних продажів це дасть?</question>
+          <question>Чим це краще за таргет?</question>
+          <question>Покажи кейси в моїй ніші</question>
+        </example_questions>
+        <note>РЕАЛЬНІ ПИТАННЯ - TBD, треба проводити глибинне дослідження</note>
+      </frequent_questions>
+
+      <content_preferences status="TBD - потрібне дослідження">
+        <platforms>TBD</platforms>
+        <formats>TBD</formats>
+        <timing>TBD</timing>
+      </content_preferences>
+
+    </ideal_customer_profile>
+
+    <research_requirements>
+      <critical_needs>
+        <need>OSINT PHD дослідження по кожному сегменту ЦА</need>
+        <need>Детальний CUSTDEV</need>
+        <need>Аналіз Reddit, Quora, спеціалізованих форумів</need>
+        <need>Систематизація болів, питань, потреб</need>
+      </critical_needs>
+    </research_requirements>
+
+  </target_audience>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 4: КОНТЕНТНА СТРАТЕГІЯ (CONTENT STRATEGY) -->
+  <!-- ============================================ -->
+  <content_strategy>
+    
+    <core_approach>
+      <primary_method>Рерайт та адаптація існуючого контенту</primary_method>
+      <philosophy>Не винаходимо велосипед - адаптуємо перевірені рішення під cannabis</philosophy>
+      
+      <content_sources>
+        <source id="1">
+          <type>Маркетингові курси</type>
+          <approach>Аналіз курсів → Розбиття на менші частини → Адаптація під cannabis</approach>
+        </source>
+        <source id="2">
+          <type>Viral чужий контент про маркетинг</type>
+          <approach>Знайти контент що "залетів" → Адаптувати під cannabis індустрію</approach>
+        </source>
+        <source id="3">
+          <type>Цілі курси по маркетингу</type>
+          <approach>Розбивати на невеликий контент для різних платформ</approach>
+        </source>
+        <source id="4">
+          <type>Короткоформатний контент що залетів</type>
+          <approach>Аналіз → Адаптація під cannabis</approach>
+        </source>
+      </content_sources>
+
+      <content_generation_needs>
+        <need>Контент-календар на місяць з чіткими темами</need>
+        <need>Системний збір новин індустрії</need>
+        <need>Системний збір контенту для рерайту</need>
+        <need>Систематичний аналіз конкурентів</need>
+      </content_generation_needs>
+    </core_approach>
+
+    <content_distribution_by_effort>
+      <vertical_video>40%</vertical_video>
+      <text_content>25%</text_content>
+      <horizontal_video>20%</horizontal_video>
+      <stories_quick>15%</stories_quick>
+      <rationale>Вертикальні відео дають максимальний reach за мінімальних зусиль. ROI в 5 разів вищий за довгі відео.</rationale>
+    </content_distribution_by_effort>
+
+    <content_priorities ranked="true">
+      <priority rank="1">
+        <type>Вертикальні віральні відео</type>
+        <reason>Майбутнє контенту, 80% трафіку</reason>
+        <platforms>TikTok, Reels, Shorts</platforms>
+      </priority>
+      <priority rank="2">
+        <type>LinkedIn текстові пости</type>
+        <reason>Там живуть decision makers</reason>
+      </priority>
+      <priority rank="3">
+        <type>X (Twitter) треди</type>
+        <reason>Thought leadership</reason>
+      </priority>
+      <priority rank="4">
+        <type>YouTube довгі відео</type>
+        <reason>Вже маємо pipeline, працює</reason>
+      </priority>
+      <priority rank="5">
+        <type>Telegram пости</type>
+        <reason>Додатковий канал</reason>
+      </priority>
+    </content_priorities>
+
+    <content_topics status="TBD - потрібне дослідження">
+      <example_topics>
+        <topic priority="HIGH">Як обійти рекламні бани (80% запитів)</topic>
+        <topic priority="HIGH">Compliance та легальні питання (70%)</topic>
+        <topic priority="MEDIUM">Кейси успішних запусків (65%)</topic>
+        <topic priority="MEDIUM">SEO для диспенсерів (50%)</topic>
+        <topic priority="MEDIUM">Email маркетинг без спам-фільтрів (45%)</topic>
+      </example_topics>
+      <note>Потрібне детальне дослідження за сегментами ЦА</note>
+    </content_topics>
+
+    <brand_voice name="Стиль Арсенія">
+      <core_characteristics>
+        <characteristic>Прямолінійний, без води</characteristic>
+        <characteristic>З конкретними цифрами</characteristic>
+        <characteristic>Data-driven підхід</characteristic>
+      </core_characteristics>
+      
+      <communication_style>
+        <do>
+          <example>Дамо 50 лідів за $20 кожен через 30 днів або повернемо гроші</example>
+        </do>
+        <dont>
+          <example>Покращимо ваші показники маркетингу</example>
+        </dont>
+      </communication_style>
+
+      <industry_terminology>
+        <use>dispensary, flower, edibles, compliance, high-risk</use>
+        <avoid>"420 blaze it" дурня - ми B2B компанія</avoid>
+      </industry_terminology>
+
+      <tone_balance>
+        <professional_b2b>50%</professional_b2b>
+        <edgy_viral>50%</edgy_viral>
+        <note>Баланс між професіоналізмом та viral контентом</note>
+      </tone_balance>
+
+      <development_status>TBD - потрібно детально продумати та документувати</development_status>
+    </brand_voice>
+
+    <content_formats status="TBD - потрібне дослідження">
+      <note>Детальне дослідження форматів для кожної платформи</note>
+    </content_formats>
+
+    <content_repurposing_model name="One Source → Multiple Outputs">
+      <example>
+        <source>1 Довге YouTube відео (10 хв)</source>
+        <outputs>
+          <output>5 Shorts (30-60 сек)</output>
+          <output>3 LinkedIn пости</output>
+          <output>10 X tweets</output>
+          <output>1 Email newsletter</output>
+          <output>15 Instagram stories</output>
+          <output>1 Blog post</output>
+        </outputs>
+        <total_pieces>35 одиниць контенту з 1 джерела</total_pieces>
+      </example>
+    </content_repurposing_model>
+
+    <trend_jacking_workflow target_time="менше 2 годин">
+      <step id="1">Моніторинг трендів (15 хв) - TikTok Creative Center</step>
+      <step id="2">Адаптація під cannabis нішу (30 хв) - Claude prompt</step>
+      <step id="3">Створення контенту (45 хв) - темплейти готові</step>
+      <step id="4">Публікація (30 хв) - всі платформи одразу</step>
+      <example_success>
+        <trend>"Of course..." тренд</trend>
+        <adaptation>"Of course cannabis brands can't run ads, but somehow make $1M monthly"</adaptation>
+        <result>250k views за день</result>
+      </example_success>
+    </trend_jacking_workflow>
+
+  </content_strategy>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 5: РЕСУРСИ (RESOURCES) -->
+  <!-- ============================================ -->
+  <resources>
+    
+    <team>
+      <member id="1">
+        <name>Арсеній</name>
+        <role>CEO & Strategist</role>
+        <responsibilities>
+          <responsibility>Стратегічне бачення</responsibility>
+          <responsibility>Особистий бренд</responsibility>
+          <responsibility>Контроль якості</responsibility>
+          <responsibility>Final approval контенту</responsibility>
+        </responsibilities>
+        <time_allocation>До 15 годин/тиждень на контент</time_allocation>
+      </member>
+      
+      <member id="2">
+        <name>Аня</name>
+        <role>AI-спеціаліст зі створення контенту</role>
+        <ai_proficiency>8/10 (монстр в AI)</ai_proficiency>
+        <time_allocation>30 годин/тиждень</time_allocation>
+        <time_breakdown>
+          <activity hours="10">Створення контенту</activity>
+          <activity hours="10">Едітінг та адаптація</activity>
+          <activity hours="5">Публікація та engagement</activity>
+          <activity hours="5">Аналітика та оптимізація</activity>
+        </time_breakdown>
+        <skills>
+          <skill>Claude Projects - налаштувала 2 проекти під стиль Арсенія</skill>
+          <skill>NotebookLM - презентації за 30 хвилин</skill>
+          <skill>HeyGen - готовий аватар Арсенія</skill>
+          <skill>ChatGPT, Midjourney - щоденне використання</skill>
+        </skills>
+      </member>
+
+      <future_expansion timeframe="1 рік">
+        <additional_roles>
+          <role>2 junior creators</role>
+        </additional_roles>
+      </future_expansion>
+    </team>
+
+    <budget>
+      <monthly_tools_budget>$500</monthly_tools_budget>
+      <breakdown>
+        <category amount="$300">AI інструменти (Claude, NotebookLM, HeyGen)</category>
+        <category amount="$200">Відео-едітори (CapCut Pro, Canva)</category>
+      </breakdown>
+      <paid_promotion status="TBD">Бюджет на просування не визначений</paid_promotion>
+      <additional_resources status="TBD">Фрілансери, стокові відео/фото</additional_resources>
+    </budget>
+
+    <technical_infrastructure>
+      <current_tools>
+        <tool>Claude AI Projects (2 кастомні персони)</tool>
+        <tool>NotebookLM</tool>
+        <tool>HeyGen AI</tool>
+        <tool>CapCut Pro</tool>
+        <tool>Canva</tool>
+      </current_tools>
+      
+      <content_assets>
+        <asset status="READY">Аватар Арсенія (HeyGen)</asset>
+        <asset status="READY">Голос Арсенія (клоновано)</asset>
+        <asset status="TBD">Фото Арсенія</asset>
+        <asset status="TBD">Лого, brand guidelines</asset>
+        <asset status="TBD">Стокові відео/фото</asset>
+        <asset status="TBD">Брендбук/style guide</asset>
+      </content_assets>
+
+      <crm_analytics status="WEAK">
+        <current_state>Погано трекаємо ліди</current_state>
+        <improvement_plan>
+          <item>UTM-мітки на всі лінки</item>
+          <item>Окрема лендінг для кожного каналу</item>
+        </improvement_plan>
+        <priority>LOW (на цьому поки менше фокусу)</priority>
+      </crm_analytics>
+
+      <video_production>
+        <equipment status="TBD">Відеостудія/обладнання для запису</equipment>
+        <approach>Все AI-generated (планується)</approach>
+      </video_production>
+    </technical_infrastructure>
+
+  </resources>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 6: ПОТОЧНИЙ КОНТЕНТ-ЗАВОД (EXISTING FACTORY) -->
+  <!-- ============================================ -->
+  <existing_content_factory>
+    
+    <scope>
+      <focus>Горизонтальні бізнес-відео довгого формату (YouTube)</focus>
+      <status>Діючий, перевірений workflow</status>
+    </scope>
+
+    <infrastructure>
+      
+      <custom_persona id="1">
+        <name>CONTENT MECE ANALYSIS</name>
+        <platform>Claude AI Project (Sonnet 4.5)</platform>
+        <type>Інтелектуальний станок для аналізу</type>
+        
+        <purpose>Глибинний аналіз контенту та створення технічних завдань</purpose>
+        
+        <capabilities>
+          <capability>Отримання текстового контенту або транскрипції відео</capability>
+          <capability>Аналіз контенту за MECE структурою</capability>
+          <capability>Розбір на теми та підтеми</capability>
+          <capability>Глибинне розуміння контексту та нюансів</capability>
+          <capability>Створення технічних завдань для різних платформ</capability>
+          <capability>Адаптація існуючого контенту під cannabis індустрію</capability>
+        </capabilities>
+        
+        <input>
+          <type>Текстовий контент</type>
+          <type>Транскрипції відео</type>
+          <type>Маркетингові матеріали</type>
+          <type>Курси по маркетингу</type>
+        </input>
+        
+        <output>
+          <type>Структуроване технічне завдання</type>
+          <format>Готове для ARSENII TWIN COPY WRITER</format>
+        </output>
+
+        <status>Працює, потребує стандартизації ТЗ-шаблонів</status>
+      </custom_persona>
+
+      <custom_persona id="2">
+        <name>ARSENII TWIN COPY WRITER</name>
+        <platform>Claude AI Project (Sonnet 4.5)</platform>
+        <type>Інтелектуальний станок для створення контенту</type>
+        
+        <purpose>Створення текстового контенту в стилі Арсенія</purpose>
+        
+        <capabilities>
+          <capability>Отримання ТЗ від CONTENT MECE ANALYSIS</capability>
+          <capability>Написання постів та скриптів</capability>
+          <capability>Консистентне дотримання стилю Арсенія</capability>
+          <capability>Адаптація під cannabis індустрію</capability>
+          <capability>Створення контенту для різних форматів</capability>
+          <capability>Людиноподібне написання (не схоже на AI)</capability>
+        </capabilities>
+        
+        <input>
+          <source>Технічне завдання від CONTENT MECE ANALYSIS</source>
+        </input>
+        
+        <output>
+          <type>Готовий текст/скрипт для відео</type>
+          <type>Пости для соцмереж</type>
+          <type>Довгоформатний контент</type>
+        </output>
+
+        <critical_feature>Розуміє та відтворює особистий стиль Арсенія</critical_feature>
+        <status>Працює, потребує стандартизації</status>
+      </custom_persona>
+
+      <tool id="3">
+        <name>Notebook LM</name>
+        <purpose>Створення відео-презентацій зі скрипта</purpose>
+        
+        <capabilities>
+          <capability>Створення відео з готовою презентацією</capability>
+          <capability>Озвучка від першої особи</capability>
+          <capability>Якісне донесення інформації</capability>
+          <capability>Інтеграція медіа-файлів за цифровими позначками</capability>
+        </capabilities>
+        
+        <input>
+          <primary>Скрипт від ARSENII TWIN COPY WRITER</primary>
+          <optional>Медіа-файли з цифровими назвами</optional>
+        </input>
+        
+        <workflow>
+          <step>Завантаження скрипта</step>
+          <step>Додавання медіа-файлів з цифровими назвами (опціонально)</step>
+          <step>Позначення в скрипті місць вставки медіа</step>
+          <step>Автоматична генерація відео з презентацією та озвучкою</step>
+        </workflow>
+        
+        <output>
+          <type>Відео-презентація 5-7 хвилин</type>
+          <quality>Професійна презентація з якісним аудіо</quality>
+        </output>
+      </tool>
+
+      <tool id="4">
+        <name>HeyGen AI</name>
+        <purpose>Брендування відео аватаром та голосом Арсенія</purpose>
+        
+        <capabilities>
+          <capability>Додавання аватара Арсенія</capability>
+          <capability>Озвучка голосом Арсенія</capability>
+          <capability>Інтеграція з презентаційними слайдами</capability>
+        </capabilities>
+        
+        <input>
+          <item>Скріншоти слайдів з Notebook LM</item>
+          <item>Транскрипція тексту з відео</item>
+        </input>
+        
+        <workflow>
+          <step>Робота скріншотів кожного слайду</step>
+          <step>Транскрипція тексту з відео</step>
+          <step>Завантаження слайдів окремо в HeyGen</step>
+          <step>Додавання тексту до кожного слайду</step>
+          <step>Інтеграція готового аватара Арсенія</step>
+          <step>Розміщення аватара у форматі кружка на кожному слайді</step>
+        </workflow>
+        
+        <output>
+          <type>Фінальне горизонтальне відео</type>
+          <features>
+            <feature>Презентація</feature>
+            <feature>Аватар Арсенія</feature>
+            <feature>Голос Арсенія</feature>
+            <feature>Брендування</feature>
+          </features>
+        </output>
+      </tool>
+
+    </infrastructure>
+
+    <process_flow>
+      <stage id="1">
+        <name>Аналіз та планування</name>
+        <tool>CONTENT MECE ANALYSIS</tool>
+        <input>Вхідний контент (курси, відео, статті)</input>
+        <process>MECE аналіз контенту</process>
+        <output>Структуроване технічне завдання</output>
+        <time>30 хвилин</time>
+      </stage>
+      
+      <stage id="2">
+        <name>Створення контенту</name>
+        <tool>ARSENII TWIN COPY WRITER</tool>
+        <input>ТЗ від попереднього етапу</input>
+        <process>Написання скрипта у стилі Арсенія</process>
+        <output>Готовий скрипт для відео</output>
+        <time>20 хвилин</time>
+      </stage>
+      
+      <stage id="3">
+        <name>Відео-презентація</name>
+        <tool>Notebook LM</tool>
+        <input>Скрипт + медіа-файли</input>
+        <process>Генерація презентації з озвучкою</process>
+        <output>Відео-презентація 5-7 хв</output>
+        <time>1 година</time>
+      </stage>
+      
+      <stage id="4">
+        <name>Брендування</name>
+        <tool>HeyGen AI</tool>
+        <input>Слайди + транскрипція</input>
+        <process>Додавання аватара та голосу Арсенія</process>
+        <output>Фінальне брендоване відео</output>
+        <time>1 година</time>
+      </stage>
+
+      <stage id="5">
+        <name>Фінальний едітінг</name>
+        <tools>Відео-редактори</tools>
+        <time>20 хвилин</time>
+      </stage>
+
+      <total_time>
+        <current>8 годин від ідеї до публікації</current>
+        <target_after_optimization>45 хвилин</target_after_optimization>
+      </total_time>
+    </process_flow>
+
+    <use_cases>
+      <use_case id="1">
+        <name>Навчальний контент</name>
+        <description>Пояснювальні відео на складні маркетингові теми</description>
+        <format>5-12 хвилин, презентація + аватар</format>
+        <goal>Формування експертності</goal>
+        <examples>Складні теми маркетингу, роз'яснення стратегій</examples>
+      </use_case>
+      
+      <use_case id="2">
+        <name>Продуктові презентації</name>
+        <description>Відео-презентації послуг агенції</description>
+        <content>Склад послуги, кейси, ціни</content>
+        <format>Story-telling формат</format>
+        <goal>Конверсія в ліди</goal>
+        <examples>Пояснювальні відео по сервісах Agency420</examples>
+      </use_case>
+    </use_cases>
+
+    <current_bottlenecks>
+      <bottleneck id="1">
+        <problem>Скріншоти для HeyGen</problem>
+        <current_time>40 хвилин</current_time>
+        <solution>Puppeteer скрипт</solution>
+        <target_time>5 хвилин</target_time>
+      </bottleneck>
+      
+      <bottleneck id="2">
+        <problem>Транскрипція між tools</problem>
+        <current_time>30 хвилин</current_time>
+        <solution>Zapier integration</solution>
+        <target_time>Автоматично</target_time>
+      </bottleneck>
+      
+      <bottleneck id="3">
+        <problem>Рендерінг відео</problem>
+        <current_time>60 хвилин</current_time>
+        <solution>Паралельний рендер</solution>
+        <target_time>20 хвилин</target_time>
+      </bottleneck>
+      
+      <bottleneck id="4">
+        <problem>Manual posting</problem>
+        <current_time>45 хвилин</current_time>
+        <solution>Buffer scheduling</solution>
+        <target_time>10 хвилин</target_time>
+      </bottleneck>
+    </current_bottlenecks>
+
+    <strengths>
+      <strength>Автоматизований пайплайн</strength>
+      <strength>Консистентність стилю</strength>
+      <strength>Персоналізація через аватар</strength>
+      <strength>Якісний вихідний продукт</strength>
+      <strength>Перевірений workflow</strength>
+    </strengths>
+
+  </existing_content_factory>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 7: ОБМЕЖЕННЯ ТА РИЗИКИ (CONSTRAINTS & RISKS) -->
+  <!-- ============================================ -->
+  <constraints_and_risks>
+    
+    <industry_specific_constraints>
+      <platform_bans>
+        <facebook_instagram>
+          <ads_status>ЗАБОРОНЕНО</ads_status>
+          <organic_status>ОБМЕЖЕНО</organic_status>
+          <risk_level>HIGH (постійні shadowbans)</risk_level>
+        </facebook_instagram>
+        
+        <tiktok>
+          <risk_level>VERY HIGH</risk_level>
+          <issue>Банять акаунти</issue>
+        </tiktok>
+        
+        <linkedin>
+          <risk_level>LOW</risk_level>
+          <note>B2B контент OK</note>
+        </linkedin>
+        
+        <x_twitter>
+          <risk_level>MEDIUM</risk_level>
+          <note>Залежить від контенту</note>
+        </x_twitter>
+        
+        <youtube>
+          <risk_level>MEDIUM-HIGH</risk_level>
+          <issue>Demonetization</issue>
+        </youtube>
+      </platform_bans>
+
+      <content_restrictions>
+        <forbidden_words>
+          <word>THC (в рекламному контексті)</word>
+          <word>High</word>
+          <word>Медичні клейми</word>
+        </forbidden_words>
+        
+        <forbidden_visuals>
+          <item>Показ споживання</item>
+          <item>Демонстрація ефектів</item>
+          <item>Прямі заклики до купівлі продукту</item>
+        </forbidden_visuals>
+        
+        <allowed>
+          <item>Едукаційний контент</item>
+          <item>B2B маркетинг</item>
+          <item>Брендинг без прямої реклами продукту</item>
+        </allowed>
+      </content_restrictions>
+
+      <mitigation_strategy>
+        <approach>Клоакінг канабіс-слів для платформ з обмеженнями</approach>
+        <note status="TBD">Потрібна типова та шаблонна стратегія в Evergreen файлі</note>
+      </mitigation_strategy>
+    </industry_specific_constraints>
+
+    <resource_constraints>
+      <time_limitations>
+        <arsenii>
+          <max_hours>15 годин/тиждень</max_hours>
+          <impact>Обмеження на створення "ручного" контенту</impact>
+          <solution>Максимальна автоматизація</solution>
+        </arsenii>
+        
+        <anya>
+          <hours>30 годин/тиждень</hours>
+          <impact>Необхідність оптимізації workflow</impact>
+        </anya>
+      </time_limitations>
+
+      <budget_constraints>
+        <monthly_limit>$500</monthly_limit>
+        <impact>Обмеження вибору інструментів</impact>
+        <approach>Фокус на найефективніших AI-tools</approach>
+      </budget_constraints>
+
+      <scaling_blockers>
+        <blocker id="1">Час Арсенія (максимум 15 год/тиждень)</blocker>
+        <blocker id="2">Compliance paranoia (перевірка кожного поста)</blocker>
+        <blocker id="3">Platform risk (можуть забанити будь-коли)</blocker>
+      </scaling_blockers>
+    </resource_constraints>
+
+    <reputation_risks>
+      <balance_challenge>
+        <professional>50%</professional>
+        <viral_edgy>50%</viral_edgy>
+        <risk>Втрата professional image при занадто viral контенті</risk>
+      </balance_challenge>
+
+      <sensitive_topics status="TBD">Які теми too sensitive</sensitive_topics>
+    </reputation_risks>
+
+  </constraints_and_risks>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 8: МЕТРИКИ ТА ВИМІРЮВАННЯ (METRICS) -->
+  <!-- ============================================ -->
+  <metrics_and_measurement>
+    
+    <top_metrics>
+      <metric id="1" priority="CRITICAL">
+        <name>Qualified Leads</name>
+        <target>50/місяць</target>
+        <definition>Leads що відповідають ICP "Giorgio"</definition>
+        <tracking_status>WEAK (потрібне покращення)</tracking_status>
+      </metric>
+
+      <metric id="2" priority="HIGH">
+        <name>Медійні охоплення</name>
+        <target>1M/місяць</target>
+        <channels>Всі платформи</channels>
+      </metric>
+
+      <metric id="3" priority="MEDIUM">
+        <name>Підписники</name>
+        <tracking>По кожній платформі окремо</tracking>
+      </metric>
+    </top_metrics>
+
+    <lead_tracking>
+      <current_state>Погано трекаємо</current_state>
+      <improvement_plan>
+        <action>UTM-мітки на всі лінки</action>
+        <action>Окрема лендінг для кожного каналу</action>
+      </improvement_plan>
+      <priority>LOW (на цьому поки менше фокусу)</priority>
+    </lead_tracking>
+
+    <content_success_criteria>
+      <successful_post status="TBD">
+        <views>TBD</views>
+        <engagement>TBD</engagement>
+        <leads>TBD</leads>
+      </successful_post>
+    </content_success_criteria>
+
+    <analytics_frequency status="TBD">
+      <review>Як часто аналізуємо performance</review>
+      <optimization>Швидкість ітерацій</optimization>
+    </analytics_frequency>
+
+  </metrics_and_measurement>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 9: МАЙБУТНЄ БАЧЕННЯ (FUTURE VISION) -->
+  <!-- ============================================ -->
+  <future_vision>
+    
+    <vision_1_year>
+      <content_volume>100+ одиниць контенту/тиждень</content_volume>
+      <automation_level>Повна автоматизація</automation_level>
+      
+      <breakdown>
+        <vertical_videos>50/тиждень</vertical_videos>
+        <text_posts>20/тиждень</text_posts>
+        <carousels_infographics>10/тиждень</carousels_infographics>
+        <stories>10/тиждень</stories>
+        <email_campaigns>10/тиждень</email_campaigns>
+      </breakdown>
+
+      <team_expansion>
+        <current>Арсеній + Аня</current>
+        <future>+ 2 junior creators</future>
+      </team_expansion>
+    </vision_1_year>
+
+    <vision_2_years name="Netflix канабіс-маркетингу">
+      <description>Щодня новий контент, як Netflix випускає шоу</description>
+      
+      <components>
+        <component>AI генерує 80% контенту в стилі Арсенія</component>
+        <component>Власна студія для запису раз на місяць</component>
+        <component>10+ каналів дистрибуції</component>
+        <component>$1M ARR тільки від контент-лідів</component>
+        <component>White-label контент-завод як окремий продукт для клієнтів</component>
+      </components>
+
+      <strategic_goal>Стати агенцією №1 до mainstream adoption ринку</strategic_goal>
+    </vision_2_years>
+
+    <product_development>
+      <new_formats status="CONSIDERATION">
+        <format>Подкасти</format>
+        <format>Вебінари</format>
+        <format>Online courses</format>
+      </new_formats>
+    </product_development>
+
+  </future_vision>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 10: КРИТИЧНІ GAPS ТА ПОТРЕБИ (CRITICAL GAPS) -->
+  <!-- ============================================ -->
+  <critical_gaps>
+    
+    <missing_processes>
+      <gap id="1" priority="CRITICAL">
+        <name>Вертикальні відео</name>
+        <status>Відсутні процеси для створення</status>
+        <consideration>Sora 2 або Veo 3</consideration>
+        <blocker>Відсутній процес по аналогії з YouTube</blocker>
+      </gap>
+
+      <gap id="2" priority="CRITICAL">
+        <name>Текстовий контент</name>
+        <status>Відсутній процес створення</status>
+        <need>Workflow для постів різних платформ</need>
+      </gap>
+
+      <gap id="3" priority="HIGH">
+        <name>Кастомні персони</name>
+        <status>Відсутні стандартизовані персони</status>
+        <needs>
+          <need>MECE аналізу (стандартизувати)</need>
+          <need>Arsenii Twin (стандартизувати)</need>
+          <need>Нові персони для інших задач</need>
+        </needs>
+      </gap>
+
+      <gap id="4" priority="HIGH">
+        <name>Типові шаблони</name>
+        <status>Відсутні</status>
+        <needs>
+          <need>Шаблони ТЗ</need>
+          <need>Файли по платформам</need>
+          <need>Input/Output специфікації</need>
+          <need>Evergreen файли для процесів</need>
+        </needs>
+      </gap>
+
+      <gap id="5" priority="HIGH">
+        <name>Детальний CUSTDEV</name>
+        <status>Відсутній</status>
+        <need>Глибинне дослідження ЦА</need>
+      </gap>
+
+      <gap id="6" priority="MEDIUM">
+        <name>Аналіз конкурентів</name>
+        <status>Відсутній системний підхід</status>
+        <need>Регулярний моніторинг та аналіз</need>
+      </gap>
+
+      <gap id="7" priority="MEDIUM">
+        <name>Системний збір новин</name>
+        <status>Відсутній</status>
+        <need>Автоматизована система моніторингу</need>
+      </gap>
+
+      <gap id="8" priority="MEDIUM">
+        <name>Системний збір контенту</name>
+        <status>Відсутній</status>
+        <need>Для рерайту та адаптації під cannabis</need>
+      </gap>
+    </missing_processes>
+
+    <research_requirements>
+      <requirement id="1" priority="CRITICAL">
+        <topic>Цільова аудиторія</topic>
+        <scope>OSINT PHD дослідження по сегментам</scope>
+        <details>Болі, питання, потреби, поведінка</details>
+      </requirement>
+
+      <requirement id="2" priority="HIGH">
+        <topic>Контент-заводи</topic>
+        <scope>GitHub, AI форуми, best practices</scope>
+        <details>Як інші вирішували подібні задачі</details>
+      </requirement>
+
+      <requirement id="3" priority="HIGH">
+        <topic>B2B контент-маркетинг</topic>
+        <scope>Формати, типи, стратегії</scope>
+        <details>Найкращі практики для B2B</details>
+      </requirement>
+
+      <requirement id="4" priority="HIGH">
+        <topic>Платформи</topic>
+        <scope>Специфіка кожної платформи</scope>
+        <details>Формати, обмеження, алгоритми</details>
+      </requirement>
+
+      <requirement id="5" priority="MEDIUM">
+        <topic>Джерела інформації по cannabis</topic>
+        <scope>Новини, тренди, інсайти індустрії</scope>
+      </requirement>
+    </research_requirements>
+
+  </critical_gaps>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 11: КЛЮЧОВІ ПРИНЦИПИ КОНТЕНТ-ЗАВОДУ -->
+  <!-- ============================================ -->
+  <key_principles>
+    
+    <principle id="1">
+      <name>Evergreen Files</name>
+      <description>Всі процеси, шаблони, специфікації мають бути в типових файлах</description>
+      <components>
+        <component>Типові файли по платформам</component>
+        <component>Типові файли по процесам</component>
+        <component>Типові Input/Output специфікації</component>
+        <component>Типові ТЗ-шаблони</component>
+        <component>Evergreen стратегії та best practices</component>
+      </components>
+      <purpose>Якісне керування та контроль контент-заводом</purpose>
+    </principle>
+
+    <principle id="2">
+      <name>Кастомні персони як інтелектуальні станки</name>
+      <description>Сприймати кастомну персону як інтелектуальний станок</description>
+      <analogy>Інтелектуальний станок який може виробляти інтелектуальні продукти</analogy>
+      <characteristics>
+        <characteristic>Виконує цільові дії та задачі</characteristic>
+        <characteristic>Працює за заданими процесами</characteristic>
+        <characteristic>Використовує шаблони</characteristic>
+        <characteristic>Консистентний output</characteristic>
+      </characteristics>
+      <mindset>Думати як інженер інтелектуальних станків</mindset>
+      <platform>Claude Projects як база</platform>
+    </principle>
+
+    <principle id="3">
+      <name>Рерайт та адаптація</name>
+      <description>Фокус на перепрацюванні існуючого контенту</description>
+      <approach>Не винаходити велосипед - адаптувати перевірені рішення</approach>
+      <scope>
+        <item>Різні формати</item>
+        <item>Різні задачі</item>
+        <item>Різні платформи</item>
+        <item>Адаптація під cannabis індустрію</item>
+      </scope>
+    </principle>
+
+    <principle id="4">
+      <name>Швидкість над досконалістю</name>
+      <philosophy>Краще 50 "добрих" ніж 5 "ідеальних"</philosophy>
+      <focus>Контент має продавати, не просто набирати лайки</focus>
+      <approach>Iterate fast, optimize later</approach>
+    </principle>
+
+    <principle id="5">
+      <name>Системність</name>
+      <description>Створити систему, не просто процес</description>
+      <components>
+        <component>Дослідження</component>
+        <component>Архітектура</component>
+        <component>Процеси</component>
+        <component>Інструменти</component>
+        <component>Метрики</component>
+      </components>
+    </principle>
+
+    <principle id="6">
+      <name>Фундамент перш за все</name>
+      <description>Зараз важливо створити фундамент заводу</description>
+      <priorities>
+        <priority>Архітектура</priority>
+        <priority>Якісні глибинні дослідження</priority>
+        <priority>Кастомні персони</priority>
+        <priority>Чіткі ТЗ та шаблони</priority>
+        <priority>Розуміння по кожній платформі</priority>
+        <priority>Аудит конкурентів</priority>
+        <priority>Структура контент-заводу</priority>
+        <priority>Input & Output для кожного етапу</priority>
+        <priority>Всі процеси задокументовані</priority>
+      </priorities>
+      <warning>Не фокусуватись на хибних напрямках</warning>
+    </principle>
+
+  </key_principles>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 12: IMMEDIATE ACTION ITEMS -->
+  <!-- ============================================ -->
+  <immediate_actions>
+    
+    <action id="1" priority="CRITICAL">
+      <name>Оновити фундаментальний артефакт</name>
+      <description>Цей документ з повним MECE розбором</description>
+      <status>IN PROGRESS</status>
+    </action>
+
+    <action id="2" priority="CRITICAL">
+      <name>Створити артефакти для глибинних досліджень</name>
+      <description>MECE структура досліджень з OSINT PHD принципами</description>
+      <topics>
+        <topic>Цільова аудиторія</topic>
+        <topic>Джерела інформації по cannabis</topic>
+        <topic>Контент-заводи (best practices)</topic>
+        <topic>B2B контент-маркетинг</topic>
+        <topic>Платформи та контент</topic>
+        <topic>Інші релевантні теми</topic>
+      </topics>
+      <status>NEXT</status>
+    </action>
+
+    <action id="3" priority="CRITICAL">
+      <name>Створити типовий промпт для досліджень</name>
+      <description>Універсальний промпт з OSINT PHD принципами</description>
+      <requirements>
+        <requirement>MECE структура</requirement>
+        <requirement>OSINT PHD методологія</requirement>
+        <requirement>Типова структура видачі результатів</requirement>
+        <requirement>Можливість подальшої роботи з результатами</requirement>
+      </requirements>
+      <status>NEXT</status>
+    </action>
+
+    <action id="4" priority="HIGH">
+      <name>Створити бачення кастомних персон</name>
+      <description>Які "інтелектуальні станки" потрібні для контент-заводу</description>
+      <scope>
+        <item>Існуючі персони (стандартизація)</item>
+        <item>Нові персони (специфікація)</item>
+        <item>Архітектура взаємодії персон</item>
+      </scope>
+      <status>NEXT</status>
+    </action>
+
+    <action id="5" priority="HIGH">
+      <name>Запустити глибинні дослідження</name>
+      <description>Систематичне дослідження за створеними планами</description>
+      <status>PENDING (після створення планів)</status>
+    </action>
+
+    <action id="6" priority="MEDIUM">
+      <name>Створити Evergreen файли</name>
+      <description>Типові шаблони, процеси, специфікації</description>
+      <status>PENDING (після досліджень)</status>
+    </action>
+
+  </immediate_actions>
+
+  <!-- ============================================ -->
+  <!-- РОЗДІЛ 13: ДОДАТКОВІ ІНСАЙТИ -->
+  <!-- ============================================ -->
+  <additional_insights>
+    
+    <insight id="1">
+      <category>Стратегія</category>
+      <observation>Фокус на конкретних цифрах та результатах</observation>
+      <data>1M охоплення, 50 лідів, 5 клієнтів - все виміряне</data>
+      <implication>Потрібна чітка система трекінгу</implication>
+    </insight>
+
+    <insight id="2">
+      <category>Approach</category>
+      <observation>Рерайт існуючого замість створення з нуля</observation>
+      <rationale>Швидше, ефективніше, менше ризиків</rationale>
+      <implication>Потрібна система збору та аналізу контенту</implication>
+    </insight>
+
+    <insight id="3">
+      <category>Автоматизація</category>
+      <observation>Поточний завод для YouTube працює</observation>
+      <success_factor>Кастомні Claude персони + спеціалізовані інструменти</success_factor>
+      <implication>Цей підхід масштабувати на інші формати</implication>
+    </insight>
+
+    <insight id="4">
+      <category>Ризики</category>
+      <observation>Cannabis індустрія має специфічні обмеження</observation>
+      <challenge>Постійна загроза банів та shadowban</challenge>
+      <implication>Потрібні обхідні стратегії та backup плани</implication>
+    </insight>
+
+    <insight id="5">
+      <category>Масштабування</category>
+      <observation>Час - головний обмежувач</observation>
+      <data>Арсеній - 15 год/тиж, Аня - 30 год/тиж</data>
+      <implication>Автоматизація not nice-to-have, а must-have</implication>
+    </insight>
+
+    <insight id="6">
+      <category>Бренд</category>
+      <observation>Стиль Арсенія - прямолінійний, з цифрами</observation>
+      <strength>Виділяється серед "м'якого" B2B контенту</strength>
+      <implication>Персона ARSENII TWIN критична для консистентності</implication>
+    </insight>
+
+  </additional_insights>
+
+  <!-- ============================================ -->
+  <!-- КІНЕЦЬ ДОКУМЕНТУ -->
+  <!-- ============================================ -->
+  <document_status>
+    <completeness>COMPREHENSIVE</completeness>
+    <structure>MECE</structure>
+    <ready_for>Створення планів досліджень та персон</ready_for>
+    <next_update>Після проведення глибинних досліджень</next_update>
+  </document_status>
+
+</content_factory_foundation_v2>
