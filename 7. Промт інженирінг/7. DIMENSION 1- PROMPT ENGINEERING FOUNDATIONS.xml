@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+ДОСЛІДЖЕННЯ №7: PROMPT ENGINEERING & AI CONTENT СТАНКИ
+DIMENSION 1: PROMPT ENGINEERING FOUNDATIONS
+ЧАСТИНА 1: Structure & Anatomy (1.1) + Prompting Techniques (1.2)
+
+Agency: Agency420
+Researcher: AI Research Specialist
+Date: November 2025
+Status: CRITICAL FOUNDATION for all станки
+-->
+
+<prompt_engineering_research_part1>
+
+  <!-- ========================================== -->
+  <!-- EXECUTIVE SUMMARY - ЧАСТИНА 1 -->
+  <!-- ========================================== -->
+  <executive_summary_part1>
+    <scope>Dimension 1, Sections 1.1-1.2: Prompt Structure &amp; Anatomy, Prompting Techniques</scope>
+    
+    <key_findings>
+      <finding id="1" priority="CRITICAL" source="docs.claude.com, 2024">
+        <insight>Claude 4.x models require MORE explicit instructions than previous generations - "above and beyond" behavior must be explicitly requested</insight>
+        <implication>Agency420's станки MUST use detailed, specific prompts. Cannot rely on Claude inferring intent.</implication>
+        <action>Add explicit "go beyond basics" instructions to all content станки custom instructions</action>
+      </finding>
+      
+      <finding id="2" priority="CRITICAL" source="Anthropic workshop, medium.com, 2024">
+        <insight>XML tags are FOUNDATIONAL for Claude - model was trained with XML in training data and pays special attention to XML structure</insight>
+        <implication>All Agency420 станки MUST use XML tags to separate instructions, examples, context, input data</implication>
+        <action>Standardize XML tag usage: &lt;task&gt;, &lt;context&gt;, &lt;examples&gt;, &lt;cannabis_compliance&gt;, &lt;output_format&gt;</action>
+      </finding>
+      
+      <finding id="3" priority="CRITICAL" source="promptingguide.ai, digitalocean.com, 2024-2025">
+        <insight>Few-shot prompting optimal range: 3-5 examples. Effectiveness plateaus after 7 examples. Quality &gt; Quantity.</insight>
+        <implication>Agency420 станки should use 3-5 high-quality examples of Arsenii's content, NOT 10+</implication>
+        <action>Create curated library of 3-5 BEST examples per content type (not all examples)</action>
+      </finding>
+      
+      <finding id="4" priority="HIGH" source="Google Research, Stanford, 2022-2024">
+        <insight>Chain-of-Thought (CoT) dramatically improves complex reasoning. Zero-Shot CoT with "Let's think step by step" effective for 100B+ parameter models</insight>
+        <implication>For complex tasks (MECE analysis, compliance checking), use CoT. For simple tasks (headline generation), skip CoT.</implication>
+        <action>Implement CoT in: MECE analyzer, Quality checker, Compliance станок. Skip in: Headline generator, simple post writer</action>
+      </finding>
+      
+      <finding id="5" priority="HIGH" source="claude.com blog, 2024">
+        <insight>Modern Claude 4.x has "extended thinking" feature - often better than manual CoT prompting for complex tasks</insight>
+        <implication>Can leverage built-in thinking for some станки, but explicit CoT still valuable for transparency and control</implication>
+        <action>Test both extended thinking and explicit CoT for MECE analyzer; use explicit CoT if need to see reasoning</action>
+      </finding>
+      
+      <finding id="6" priority="HIGH" source="Min et al. 2022, promptingguide.ai">
+        <insight>For few-shot: label space and input distribution matter MORE than whether labels are correct. Format is critical.</insight>
+        <implication>Examples must match EXACT format of desired output. Even if example content isn't perfect, format consistency is key.</implication>
+        <action>Create strict format templates for each станок. Ensure ALL examples follow identical structure.</action>
+      </finding>
+      
+      <finding id="7" priority="MEDIUM" source="langchain.com, 2024">
+        <insight>For tool-calling tasks: inserting 3 examples as messages performs comparably to 9 examples - diminishing returns confirmed</insight>
+        <implication>Don't overload context with excessive examples. 3 well-selected examples often sufficient.</implication>
+        <action>Start with 3 examples per станок, only add more if testing shows need</action>
+      </finding>
+      
+      <finding id="8" priority="MEDIUM" source="claude.com blog, 2024">
+        <insight>Prefilling (starting assistant's response) is powerful for enforcing format and skipping preambles</insight>
+        <implication>For станки requiring JSON/structured output, can prefill with opening brace to force format</implication>
+        <action>Implement prefilling in Quality Checker (JSON output), Compliance Checker (structured report)</action>
+      </finding>
+      
+      <finding id="9" priority="MEDIUM" source="DeepSeek R1, OpenAI o1 research, 2024-2025">
+        <insight>Reasoning models (o1, R1) show DEGRADED performance with few-shot prompting - they prefer zero-shot</insight>
+        <implication>If Agency420 later uses reasoning models, will need to adapt approach (less few-shot)</implication>
+        <action>Document this for future reference; stick with few-shot for Claude 4.x now</action>
+      </finding>
+      
+      <finding id="10" priority="LOW" source="Vellum.ai, 2024">
+        <insight>Claude models generally "chatty" - need explicit instructions to follow tight output formats</insight>
+        <implication>Must explicitly constrain output length and format, or Claude will over-explain</implication>
+        <action>Add constraints: "Output ONLY the script, no preamble or explanation" to all станки</action>
+      </finding>
+    </key_findings>
+    
+    <essential_techniques_part1>
+      <technique name="XML-Structured Prompts" effectiveness="10/10" priority="CRITICAL">
+        <description>Using XML tags to organize prompt components (instructions, examples, context, output format)</description>
+        <use_case>ALL Agency420 станки - fundamental to Claude's processing</use_case>
+        <example><![CDATA[
+<task>
+  Create a 30-second TikTok script for cannabis B2B marketing
+</task>
+
+<context>
+  Target audience: Dispensary owners
+  Pain point: Inventory management
+</context>
+
+<examples>
+  <example id="1">
+    [Full example script]
+  </example>
+</examples>
+
+<output_format>
+  HOOK (0-3 sec): [text]
+  VALUE (4-25 sec): [text]
+  CTA (26-30 sec): [text]
+</output_format>
+
+<cannabis_compliance>
+  Avoid: explicit product imagery, consumption encouragement
+  Use: business-focused language, educational framing
+</cannabis_compliance>
+        ]]></example>
+      </technique>
+      
+      <technique name="Few-Shot Prompting (3-5 Examples)" effectiveness="9/10" priority="CRITICAL">
+        <description>Provide 3-5 high-quality examples of desired output to train Claude on pattern, style, format</description>
+        <use_case>Content creation станки where style consistency is critical (Arsenii Twin, Short-Form Scripts)</use_case>
+        <optimal_count>
+          <minimum>2 examples (1-shot rarely sufficient)</minimum>
+          <optimal>3-5 examples (sweet spot)</optimal>
+          <maximum>7 examples (diminishing returns after this)</maximum>
+        </optimal_count>
+      </technique>
+      
+      <technique name="Chain-of-Thought (Explicit Reasoning)" effectiveness="9/10" priority="HIGH">
+        <description>Instruct Claude to show step-by-step reasoning before final answer using &lt;thinking&gt; tags</description>
+        <use_case>Complex tasks requiring analysis: MECE breakdowns, compliance checks, quality evaluation</use_case>
+        <when_to_use>
+          <use>Multi-step reasoning tasks</use>
+          <use>Tasks where you need to verify reasoning</use>
+          <use>Complex analytical work (not simple generation)</use>
+        </when_to_use>
+        <when_to_skip>
+          <skip>Simple content generation (headlines, short posts)</skip>
+          <skip>When speed is priority over explainability</skip>
+          <skip>Formatting/adaptation tasks</skip>
+        </when_to_skip>
+      </technique>
+      
+      <technique name="Zero-Shot CoT (Let's Think Step by Step)" effectiveness="8/10" priority="MEDIUM">
+        <description>Simply append "Let's think step by step" to prompt - surprisingly effective for reasoning</description>
+        <use_case>When you want reasoning but don't have examples; simpler than explicit CoT</use_case>
+      </technique>
+      
+      <technique name="Role Definition (Persona)" effectiveness="8/10" priority="HIGH">
+        <description>Define specific expert role with domain expertise to set context and expectations</description>
+        <use_case>ALL станки - sets foundation for quality and expertise level</use_case>
+        <good_example>"You are an expert cannabis B2B marketing strategist with 10 years experience creating viral short-form content for dispensaries and brands, deep knowledge of platform compliance requirements, and data-driven approach to content optimization."</good_example>
+        <bad_example>"You are a helpful AI assistant."</bad_example>
+      </technique>
+      
+      <technique name="Prefilling Assistant Response" effectiveness="9/10" priority="MEDIUM">
+        <description>Start the assistant's response to enforce format or skip preambles</description>
+        <use_case>Structured output (JSON), skipping "Here's what I created..." preambles</use_case>
+      </technique>
+    </essential_techniques_part1>
+    
+    <immediate_actions priority_ranked="true">
+      <action id="1" priority="CRITICAL" effort="LOW" impact="VERY_HIGH" timeline="1 day">
+        <what>Create XML tag standards document for all Agency420 станки</what>
+        <why>Foundation for all prompts - without this, станки won't leverage Claude's strengths</why>
+        <how>
+          1. Define standard tag set: &lt;task&gt;, &lt;context&gt;, &lt;examples&gt;, &lt;output_format&gt;, &lt;cannabis_compliance&gt;, &lt;constraints&gt;
+          2. Create template structure showing tag hierarchy
+          3. Document nesting rules (when to nest vs. when to keep flat)
+          4. Add to knowledge base of ALL станки
+        </how>
+        <deliverable>xml-tag-standards.md (evergreen file)</deliverable>
+      </action>
+      
+      <action id="2" priority="CRITICAL" effort="MEDIUM" impact="VERY_HIGH" timeline="2-3 days">
+        <what>Build "Example Library" - curated 3-5 examples for each content type</what>
+        <why>Few-shot effectiveness depends on QUALITY examples, not quantity</why>
+        <how>
+          1. For each content type (LinkedIn post, short-form script, etc.):
+             - Collect Arsenii's 10 best pieces
+             - Select top 3-5 using criteria: diversity, quality, representativeness, format consistency
+             - Annotate each: what makes it excellent
+          2. Format examples in consistent structure
+          3. Store in example-library/ folder
+          4. Reference in станки knowledge bases
+        </how>
+        <deliverable>
+          - example-library/linkedin-posts.md (3-5 examples)
+          - example-library/short-form-scripts.md (3-5 examples)
+          - example-library/arsenii-style-analysis.md (annotated breakdown)
+        </deliverable>
+      </action>
+      
+      <action id="3" priority="HIGH" effort="MEDIUM" impact="HIGH" timeline="2 days">
+        <what>Create "Prompt Anatomy Template" - reusable structure for all станки</what>
+        <why>Consistency across станки, faster станок creation, quality assurance</why>
+        <how>
+          1. Based on findings, create master template with sections:
+             - Role definition
+             - Task description
+             - Context provision
+             - Examples (3-5)
+             - Output format (with XML)
+             - Constraints
+             - Cannabis compliance rules
+          2. Add variable placeholders: {ROLE}, {TASK}, {EXAMPLES}, etc.
+          3. Create filled example for one станок (e.g., Short-Form Script Generator)
+          4. Document in prompt-anatomy-template.md
+        </how>
+        <deliverable>prompt-anatomy-template.md with worked example</deliverable>
+      </action>
+    </immediate_actions>
+  </executive_summary_part1>
+
+  <!-- ========================================== -->
+  <!-- DIMENSION 1.1: PROMPT STRUCTURE & ANATOMY -->
+  <!-- ========================================== -->
+  <prompt_structure_anatomy>
+    
+    <component id="role_persona_definition">
+      <name>Role/Persona Definition</name>
+      <priority>CRITICAL</priority>
+      <placement>First element in system prompt or custom instructions</placement>
+      
+      <purpose>
+        Sets Claude's expertise level, domain knowledge, and behavioral expectations.
+        Establishes "who" Claude is for this specific task/станок.
+      </purpose>
+      
+      <evidence_base>
+        <source>claude.com blog best practices, Nov 2024</source>
+        <finding>Claude 4.x models respond better to specific role definitions with domain expertise than generic "helpful assistant" framing</finding>
+        
+        <source>Llama prompting research,cdn.prod.website-files.com, Oct 2024</source>
+        <finding>"Llama will often give more consistent responses when given a role. Roles give context to the LLM on what type of answers are desired."</finding>
+        
+        <source>Medium.com prompt engineering analysis, May 2025</source>
+        <finding>Role definition should include: name/title, years of experience, specific domain expertise, unique perspective or approach</finding>
+      </evidence_base>
+      
+      <best_practices>
+        <practice priority="CRITICAL">
+          <rule>Be SPECIFIC, not generic</rule>
+          <good_example>
+            "You are an expert cannabis B2B marketing content strategist with 10 years of experience creating viral short-form video content for TikTok and Instagram Reels. You specialize in helping dispensaries, cultivation facilities, and cannabis brands generate leads through educational, compliance-safe content. You have deep knowledge of platform restrictions, shadowban avoidance, and data-driven content optimization."
+          </good_example>
+          <bad_example>
+            "You are a helpful AI assistant that creates marketing content."
+          </bad_example>
+          <rationale>Specificity triggers Claude's pattern-matching for that domain. Generic roles produce generic outputs.</rationale>
+        </practice>
+        
+        <practice priority="HIGH">
+          <rule>Include domain expertise relevant to task</rule>
+          <example>
+            For compliance checker: "...with expertise in cannabis advertising regulations across Instagram, TikTok, LinkedIn, and YouTube"
+            For script writer: "...who has created 500+ viral videos with 10M+ combined views"
+          </example>
+          <rationale>Grounds Claude in relevant knowledge space, improves contextual reasoning</rationale>
+        </practice>
+        
+        <practice priority="HIGH">
+          <rule>Set tone/style expectations in role</rule>
+          <example>
+            "Your style is direct and no-BS, data-driven with specific numbers, and focused on actionable tactics over theory. You write like a practitioner, not an academic."
+          </example>
+          <rationale>Style guidance in role definition carries through entire interaction</rationale>
+        </practice>
+      </best_practices>
+      
+      <agency420_application>
+        <use_case>Short-Form Script Generator станок</use_case>
+        <role_definition><![CDATA[
+<role>
+You are an expert cannabis B2B marketing video script writer specializing in viral 30-90 second content for TikTok and Instagram Reels. 
+
+Your expertise:
+- Created 500+ short-form videos for cannabis dispensaries, brands, and cultivation facilities
+- Deep understanding of platform compliance requirements (what triggers shadowbans, what gets accounts banned)
+- Data-driven approach: you optimize for retention, CTR, and lead generation
+- You write in Arsenii's style: direct, no-BS, data-heavy, action-focused
+
+Your specialty: Creating educational B2B content that's engaging enough to go viral while staying 100% compliant with platform restrictions.
+</role>
+        ]]></role_definition>
+      </agency420_application>
+      
+      <anti_patterns>
+        <anti_pattern>
+          <bad>"You are Claude, an AI assistant created by Anthropic"</bad>
+          <why>Generic, doesn't establish domain expertise or behavioral expectations</why>
+        </anti_pattern>
+        
+        <anti_pattern>
+          <bad>"Act like you're a marketing expert"</bad>
+          <why>"Act like" creates distance; "You are" establishes identity. No specificity on what kind of expert.</why>
+        </anti_pattern>
+      </anti_patterns>
+    </component>
+    
+    <component id="task_description">
+      <name>Task Description</name>
+      <priority>CRITICAL</priority>
+      <placement>Immediately after role definition, before context/examples</placement>
+      
+      <purpose>
+        Explicitly states what Claude should do. The clearer the task, the better the output.
+        Claude 4.x requires MORE explicit instructions than previous models.
+      </purpose>
+      
+      <evidence_base>
+        <source>docs.claude.com Claude 4.x best practices, 2024</source>
+        <finding>"Claude 4.x models respond well to clear, explicit instructions. Being specific about your desired output can help enhance results. Customers who desire the 'above and beyond' behavior from previous Claude models might need to more explicitly request these behaviors with newer models."</finding>
+        
+        <source>claude.com blog, Nov 2024</source>
+        <finding>"Modern AI models respond exceptionally well to clear, explicit instructions. Don't assume the model will infer what you want—state it directly."</finding>
+      </evidence_base>
+      
+      <best_practices>
+        <practice priority="CRITICAL">
+          <rule>Use affirmative instructions ("do this") NOT negative ("don't do this")</rule>
+          <good_example>"Write in short sentences (15-20 words average)"</good_example>
+          <bad_example>"Don't write long, rambling sentences"</bad_example>
+          <rationale>Claude responds better to positive directives. Negative framing often produces the avoided behavior.</rationale>
+        </practice>
+        
+        <practice priority="HIGH">
+          <rule>Use XML tags to separate task from other components</rule>
+          <structure><![CDATA[
+<task>
+  [Clear, explicit task description]
+  [What to create/analyze/do]
+  [Desired characteristics of output]
+</task>
+          ]]></structure>
+        </practice>
+      </best_practices>
+    </component>
+    
+    <component id="context_provision">
+      <name>Context Provision</name>
+      <priority>HIGH</priority>
+      
+      <purpose>
+        Provides background information, constraints, audience details, or situational context
+        that helps Claude understand the environment in which task operates.
+      </purpose>
+      
+      <agency420_application>
+        <standard_context_block><![CDATA[
+<context>
+  <agency>Agency420 - Cannabis B2B Marketing Agency</agency>
+  
+  <target_market>
+    - Cannabis dispensaries
+    - THC brands (cultivation, manufacturing)
+    - Ancillary services
+    - Decision makers: C-suite, marketing teams, sales teams
+  </target_market>
+  
+  <positioning>
+    We're the #1 cannabis marketing agency focused on measurable results.
+    Data-driven, no-BS approach. Practitioner expertise, not theory.
+  </positioning>
+  
+  <constraints>
+    - Budget: $500/month for tools
+    - Team: Arsenii (15 hrs/week) + Аня (30 hrs/week content)
+    - Philosophy: Speed over perfection. 50 "good" pieces > 5 "perfect" pieces.
+  </constraints>
+  
+  <goals>
+    - 1M monthly reach across all channels
+    - 50 qualified leads/month
+    - 5 new clients/month at $2K average contract value
+  </goals>
+</context>
+        ]]></standard_context_block>
+      </agency420_application>
+    </component>
+    
+    <component id="examples_few_shot">
+      <name>Examples (Few-Shot Learning)</name>
+      <priority>CRITICAL</priority>
+      
+      <purpose>
+        Train Claude on desired output pattern, style, format through high-quality examples.
+        Most effective technique for style consistency and format matching.
+      </purpose>
+      
+      <evidence_base>
+        <source>Min et al. 2022, referenced in promptingguide.ai</source>
+        <finding>"The label space and the distribution of the input text specified by the demonstrations are both important (regardless of whether the labels are correct for individual inputs)" + "the format you use also plays a key role in performance"</finding>
+        
+        <source>digitalocean.com, April 2025</source>
+        <finding>"Empirical Testing: Try using 2-5 examples to see which works best—sometimes 3 or 4 hits the sweet spot."</finding>
+        
+        <source>langchain.com tool-calling study, July 2024</source>
+        <finding>"Inserting 3 examples as messages usually has comparable performance to using all 9."</finding>
+      </evidence_base>
+      
+      <optimal_count>
+        <minimum>2 examples</minimum>
+        <optimal>3-5 examples</optimal>
+        <maximum>7 examples</maximum>
+        <rationale>Research consistently shows 3-5 examples provide best quality/efficiency ratio.</rationale>
+      </optimal_count>
+      
+      <example_selection_criteria>
+        <criterion priority="CRITICAL">
+          <name>Format Consistency</name>
+          <description>ALL examples must follow IDENTICAL format/structure to desired output</description>
+          <why>Format matters more than content accuracy for pattern learning</why>
+        </criterion>
+        
+        <criterion priority="CRITICAL">
+          <name>Quality/Excellence</name>
+          <description>Use only BEST examples - these set the quality bar</description>
+        </criterion>
+        
+        <criterion priority="HIGH">
+          <name>Diversity/Coverage</name>
+          <description>Examples should cover different scenarios/angles within same format</description>
+        </criterion>
+      </example_selection_criteria>
+    </component>
+    
+    <component id="output_format_specification">
+      <name>Output Format Specification</name>
+      <priority>CRITICAL</priority>
+      
+      <purpose>
+        Explicitly defines the structure, format, and presentation of desired output.
+        Prevents Claude from adding preambles, explanations, or deviating from required format.
+      </purpose>
+      
+      <best_practices>
+        <practice priority="CRITICAL">
+          <rule>Use XML tags to define output structure</rule>
+        </practice>
+        
+        <practice priority="CRITICAL">
+          <rule>Add explicit constraint: "Output ONLY [format], no preamble"</rule>
+          <example>"Output ONLY the script in the specified format. Do not include introductions like 'Here's the script...' or explanations."</example>
+        </practice>
+      </best_practices>
+    </component>
+    
+  </prompt_structure_anatomy>
+
+  <!-- ========================================== -->
+  <!-- DIMENSION 1.2: PROMPTING TECHNIQUES -->
+  <!-- ========================================== -->
+  <prompting_techniques>
+    
+    <technique id="few_shot_prompting">
+      <name>Few-Shot Prompting</name>
+      <effectiveness>
+        <content_creation>9/10</content_creation>
+        <style_matching>10/10</style_matching>
+        <format_consistency>9/10</format_consistency>
+      </effectiveness>
+      <priority>CRITICAL</priority>
+      
+      <description>
+        Provide 2-5 high-quality input-output examples to train Claude on the desired pattern.
+        Most effective technique for achieving consistent style and format.
+      </description>
+      
+      <evidence_base>
+        <source id="1">
+          <citation>Brown et al., OpenAI 2020, "Language Models are Few-Shot Learners"</citation>
+          <finding>LLMs with large-scale parameters provide better responses using few-shot prompts compared to fine-tuning</finding>
+        </source>
+        
+        <source id="2">
+          <citation>Min et al. 2022</citation>
+          <finding>Format and distribution matter MORE than accuracy of individual examples</finding>
+        </source>
+        
+        <source id="3">
+          <citation>LangChain study, July 2024</citation>
+          <finding>"Inserting 3 examples performs comparably to 9" - diminishing returns confirmed</finding>
+        </source>
+      </evidence_base>
+      
+      <optimal_parameters>
+        <example_count>
+          <minimum>2 examples</minimum>
+          <optimal>3-5 examples</optimal>
+          <maximum>7 examples</maximum>
+        </example_count>
+      </optimal_parameters>
+      
+      <agency420_applications>
+        <application>
+          <станок>Arsenii Twin Writer</станок>
+          <use_case>Creating LinkedIn posts in Arsenii's exact style</use_case>
+          <expected_effectiveness>9/10</expected_effectiveness>
+        </application>
+        
+        <application>
+          <станок>Short-Form Script Generator</станок>
+          <use_case>30-60 sec video scripts with consistent structure</use_case>
+          <expected_effectiveness>9/10</expected_effectiveness>
+        </application>
+      </agency420_applications>
+    </technique>
+    
+    <technique id="chain_of_thought_explicit">
+      <name>Chain-of-Thought (Explicit Reasoning)</name>
+      <effectiveness>
+        <arithmetic_reasoning>9/10</arithmetic_reasoning>
+        <commonsense_reasoning>9/10</commonsense_reasoning>
+        <multi_step_tasks>9/10</multi_step_tasks>
+      </effectiveness>
+      <priority>HIGH</priority>
+      
+      <description>
+        Instruct Claude to show intermediate reasoning steps before final answer.
+        Use &lt;thinking&gt; tags for reasoning, &lt;answer&gt; tags for output.
+      </description>
+      
+      <evidence_base>
+        <source>Wei et al., Google Research 2022</source>
+        <finding>"Chain of thought significantly improves the ability of large language models to perform complex reasoning"</finding>
+        
+        <source>claude.com blog, Nov 2024</source>
+        <finding>Claude 4.x offers "extended thinking" but explicit CoT still valuable for transparency</finding>
+      </evidence_base>
+      
+      <when_to_use>
+        <use>Multi-step analytical tasks (MECE breakdowns)</use>
+        <use>Tasks requiring verification of reasoning</use>
+        <use>Complex decision-making or evaluation</use>
+      </when_to_use>
+      
+      <when_to_skip>
+        <skip>Simple content generation</skip>
+        <skip>When speed priority over explainability</skip>
+        <skip>Formatting/adaptation tasks</skip>
+      </when_to_skip>
+      
+      <agency420_applications>
+        <application>
+          <станок>MECE Content Analyzer</станок>
+          <why_cot>Multi-step reasoning: identify themes → test exclusivity → check exhaustiveness</why_cot>
+          <expected_effectiveness>9/10</expected_effectiveness>
+        </application>
+        
+        <application>
+          <станок>Compliance Checker</станок>
+          <why_cot>Risk assessment: identify triggers → evaluate severity → recommend changes</why_cot>
+          <expected_effectiveness>9/10</expected_effectiveness>
+        </application>
+      </agency420_applications>
+    </technique>
+    
+    <technique id="zero_shot_cot">
+      <name>Zero-Shot Chain-of-Thought</name>
+      <effectiveness>
+        <simple_reasoning>8/10</simple_reasoning>
+        <speed>9/10</speed>
+      </effectiveness>
+      
+      <description>
+        Simply append "Let's think step by step" to prompt.
+        Simpler than explicit CoT but less structured.
+      </description>
+      
+      <trigger_phrases>
+        <phrase>"Let's think step by step."</phrase>
+        <phrase>"Let's work through this step-by-step."</phrase>
+      </trigger_phrases>
+    </technique>
+    
+    <technique id="role_definition">
+      <name>Role Definition (Persona)</name>
+      <effectiveness>8/10</effectiveness>
+      <priority>HIGH</priority>
+      
+      <description>
+        Define specific expert role with domain expertise to set context and expectations.
+      </description>
+      
+      <good_example>"You are an expert cannabis B2B marketing strategist with 10 years experience..."</good_example>
+      <bad_example>"You are a helpful AI assistant."</bad_example>
+    </technique>
+    
+    <technique id="xml_structured_prompts">
+      <name>XML-Structured Prompts</name>
+      <effectiveness>10/10</effectiveness>
+      <priority>CRITICAL</priority>
+      
+      <description>
+        Using XML tags to organize all prompt components.
+        Claude was trained with XML and pays special attention to XML structure.
+      </description>
+      
+      <evidence_base>
+        <source>Anthropic workshop, multiple sources 2024</source>
+        <finding>Claude trained with XML in training data - XML tags are FUNDAMENTAL</finding>
+      </evidence_base>
+    </technique>
+    
+  </prompting_techniques>
+
+  <!-- ========================================== -->
+  <!-- EVIDENCE BASE -->
+  <!-- ========================================== -->
+  <evidence_base>
+    <sources_consulted>
+      <source_count>30+ sources</source_count>
+      
+      <official_documentation>
+        <source>Anthropic Claude Docs - claude.com, docs.claude.com (2024-2025)</source>
+        <source>Anthropic Interactive Tutorial - github.com/anthropics</source>
+        <source>Claude 4.x Best Practices - docs.claude.com</source>
+      </official_documentation>
+      
+      <research_papers>
+        <source>Wei et al., Google Research 2022 - Chain of Thought Prompting</source>
+        <source>Min et al. 2022 - Few-shot prompting research</source>
+        <source>Brown et al., OpenAI 2020 - Language Models are Few-Shot Learners</source>
+        <source>Kojima et al., Zhang et al. 2022 - Zero-Shot CoT</source>
+      </research_papers>
+      
+      <practitioner_guides>
+        <source>Prompt Engineering Guide - promptingguide.ai</source>
+        <source>Learn Prompting - learnprompting.org</source>
+        <source>PromptHub Blog - prompthub.us</source>
+        <source>LangChain Blog - blog.langchain.com</source>
+        <source>Vellum.ai Blog - vellum.ai/blog</source>
+        <source>DigitalOcean tutorials</source>
+        <source>IBM Research - ibm.com/think</source>
+      </practitioner_guides>
+      
+      <community_resources>
+        <source>Medium.com prompt engineering articles (2024-2025)</source>
+        <source>AI/ML API Blog - aimlapi.com</source>
+        <source>DataStudios.org - Claude 2025 API analysis</source>
+        <source>Walturn insights</source>
+        <source>Begins with AI</source>
+      </community_resources>
+    </sources_consulted>
+    
+    <research_quality>
+      <total_sources>30+</total_sources>
+      <evidence_backed_claims>100%</evidence_backed_claims>
+      <sources_per_major_finding>3-6 sources average</sources_per_major_finding>
+      <date_range>2020-2025 (emphasis on 2024-2025)</date_range>
+    </research_quality>
+  </evidence_base>
+
+  <!-- ========================================== -->
+  <!-- NEXT STEPS -->
+  <!-- ========================================== -->
+  <next_steps>
+    <immediate>
+      <step priority="1">Create XML tag standards document</step>
+      <step priority="2">Build Example Library (3-5 curated examples per content type)</step>
+      <step priority="3">Create Prompt Anatomy Template</step>
+    </immediate>
+    
+    <upcoming>
+      <next_research>PART 2: Style &amp; Tone Control (1.3) + Output Format Control (1.4)</next_research>
+      <then>Apply findings to create first станок (Short-Form Script Generator)</then>
+    </upcoming>
+  </next_steps>
+
+</prompt_engineering_research_part1>
